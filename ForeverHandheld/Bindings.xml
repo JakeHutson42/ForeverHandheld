@@ -1,0 +1,8 @@
+<Bindings>
+    <Binding name="FOREVERHANDHELD_OPEN" header="FOREVERHANDHELD">
+        ForeverHandheld_OpenSettings()
+    </Binding>
+    <Binding name="FOREVERHANDHELD_TOGGLE_MODE">
+        ForeverHandheld_ToggleMode()
+    </Binding>
+</Bindings>

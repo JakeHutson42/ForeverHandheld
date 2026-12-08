@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: Forever Handheld
+## Notes: A small WoW: Forever HUD for handheld play.
+## Version: 0.1.0
+## AddonCompartmentFunc: ForeverHandheld_OpenSettings
+## SavedVariables: ForeverHandheldDB
+## SavedVariablesPerCharacter: ForeverHandheldCharacterDB
+
+Layout.lua
+HUD.lua
+Settings.lua
+Core.lua
